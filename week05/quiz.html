@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Product Page Example</title>
+
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+</head>
+<body>
+
+<!-- ░░░ Navbar ░░░ -->
+<nav class="navbar navbar-expand-lg navbar-light bg-light">
+    <div class="container-fluid">
+        <a class="navbar-brand" href="#">Navbar</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav me-auto">
+                <li class="nav-item"><a class="nav-link active">Home</a></li>
+                <li class="nav-item"><a class="nav-link">Link</a></li>
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Dropdown</a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item">Action</a></li>
+                        <li><a class="dropdown-item">Another action</a></li>
+                    </ul>
+                </li>
+            </ul>
+
+            <form class="d-flex">
+                <input class="form-control me-2" type="search">
+                <button class="btn btn-outline-success">Search</button>
+            </form>
+        </div>
+    </div>
+</nav>
+
+<!-- ░░░ Alert ░░░ -->
+<div class="alert alert-warning alert-dismissible fade show mt-2 text-center" role="alert">
+    ประกาศสำคัญ: ร้านจะหยุดทำการในวันที่ 31 ธ.ค. - 7 ม.ค.
+    <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+</div>
+
+<!-- ░░░ Breadcrumb ░░░ -->
+<nav aria-label="breadcrumb" class="ms-4">
+    <ol class="breadcrumb">
+        <li class="breadcrumb-item"><a href="#">หน้าแรก</a></li>
+        <li class="breadcrumb-item"><a href="#">หมวดหมู่สินค้า</a></li>
+        <li class="breadcrumb-item active">ชื่อสินค้า</li>
+    </ol>
+</nav>
+
+<div class="container mt-3">
+
+    <div class="row">
+
+        <!-- LEFT: Carousel -->
+        <div class="col-md-6">
+
+            <!-- ░░░ Carousel ░░░ -->
+            <div id="productCarousel" class="carousel slide" data-bs-ride="carousel">
+
+                <!-- indicators -->
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#productCarousel" data-bs-slide-to="0" class="active"></button>
+                    <button type="button" data-bs-target="#productCarousel" data-bs-slide-to="1"></button>
+                    <button type="button" data-bs-target="#productCarousel" data-bs-slide-to="2"></button>
+                </div>
+
+                <div class="carousel-inner rounded border">
+                    <div class="carousel-item active">
+                        <img src="https://baoji.co.th/wp-content/uploads/2025/05/BJM935_BLACK_D1-1.jpg" class="d-block w-100">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="https://baoji.co.th/wp-content/uploads/2025/06/BJM840_wh-blue1.jpg" class="d-block w-100">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="https://baoji.co.th/wp-content/uploads/2025/05/BJM935_BLUE_C1-1.jpg" class="d-block w-100">
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- RIGHT: Product Detail -->
+        <div class="col-md-6">
+
+            <h3 class="fw-bold">รองเท้าฟุตซอล baoji <span class="badge text-bg-secondary">ใหม่</span></h3>
+
+            <div class="text-warning mb-2">
+                ★★★★★ <span class="text-dark">(4.5)</span>
+            </div>
+
+            <h4 class="text-danger mb-2">฿899</h4>
+
+            <!-- Input Group -->
+            <label class="form-label">จำนวน</label>
+            <div class="input-group mb-3">
+                <button class="btn btn-outline-secondary">-</button>
+                <input type="text" class="form-control text-center" value="1">
+                <button class="btn btn-outline-secondary">+</button>
+            </div>
+
+            <button class="btn btn-primary w-100">เพิ่มลงรถเข็น</button>
+        </div>
+
+    </div>
+
+    <div class="row mt-4">
+
+        <!-- LEFT: Product Details (Accordion) -->
+        <div class="col-md-8">
+
+            <!-- ░░░ Accordion ░░░ -->
+            <div class="accordion" id="accordionExample">
+
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button" data-bs-toggle="collapse" data-bs-target="#collapseOne">
+                            รายละเอียดสินค้า
+                        </button>
+                    </h2>
+                    <div id="collapseOne" class="accordion-collapse collapse show">
+                        <div class="accordion-body">
+                            -รายละเอียดสินค้า เน้นวัสดุหนัง PU นุ่ม เบา ทนทาน มีลายเย็บเพิ่มความแม่นยำ, พื้นยางพาราสมบูรณ์เต็มพื้น รองรับแรงกระแทกดี เย็บหัวรองเท้าเพื่อความทนทานพิเศษ (เช่น รุ่น BJM840, Battle), มีหลายสีสัน รุ่นผูกเชือก (เช่น BJM 741) ราคาเข้าถึงง่าย และมีขนาดให้เลือก แต่ควรเผื่อไซส์ 1 เบอร์สำหรับคนหน้าเท้ากว้าง<br>
+                            -คุณสมบัติ หนัง PU นุ่มสบาย, น้ำหนักเบา, พื้นยางเย็บรอบทนทาน, ช่วยลดแรงกระแทก, และกันลื่นได้ดี, ออกแบบให้โฉบเฉี่ยว สวมใส่สบายและแม่นยำ, มักมีดีไซน์ทันสมัยและราคาเข้าถึงง่าย เหมาะสำหรับผู้เล่นฟุตซอลทุกระดับที่ต้องการความคุ้มค่าและประสิทธิภาพในการเล่น. <br>
+                            -รายละเอียดเพิ่มเติม เป็นที่นิยมด้วยดีไซน์สปอร์ต วัสดุหนัง PU นุ่มกำลังดี พื้นยางพาราเต็มผืนลายคาโม่หรือลายพิเศษยึดเกาะดี เล่นได้ทั้งคอร์ทในร่มและพื้นถนน (คอนกรีต) เน้นการเคลื่อนไหวที่คล่องตัว ดีไซน์เพรียวบาง สำหรับคนหน้าเท้ากว้างแนะนำเผื่อ 1 เบอร์ (ขนาดห่างกัน 0.5 ซม.) มีรุ่นยอดนิยมเช่น BJM935 และรุ่น Battle ให้เลือกหลายสี. 
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- RIGHT: Sponsored Product (Card) -->
+        <div class="col-md-4">
+
+            <!-- ░░░ Card ░░░ -->
+            <div class="card">
+                <img src="https://via.placeholder.com/350x250" class="card-img-top">
+                <div class="card-body">
+                    <h5 class="card-title">Sponsored Product</h5>
+                    <p class="card-text">฿1,000.00</p>
+                    <a class="btn btn-primary">ดูสินค้า</a>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+</div>
